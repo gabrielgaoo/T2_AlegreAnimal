@@ -10,6 +10,9 @@ Arquivos
 - storage.py  : leitura e gravacao do arquivo dados.json.
 - dados.json  : criado automaticamente na primeira execucao, na mesma
                 pasta do codigo.
+- interface.py: interface grafica (extra), feita com Streamlit.
+- assets/     : imagens usadas pela interface.
+- .streamlit/ : tema de cores da interface.
 
 Como executar
 1. Abra esta pasta no terminal (ou no VS Code).
@@ -17,6 +20,20 @@ Como executar
        python main.py
 Nao e necessario instalar nenhuma biblioteca: o sistema usa apenas
 modulos que ja vem com o Python (json, os, shutil, datetime).
+
+Interface grafica (extra, opcional)
+A versao de terminal acima continua sem dependencias. Apenas a interface
+grafica precisa do Streamlit:
+1. Instale uma vez:
+       pip install -r requirements.txt
+2. Execute:
+       streamlit run interface.py
+   O navegador abre em http://localhost:8501.
+3. Login: usuario admin, senha admin.
+A interface usa o mesmo dados.json e as mesmas regras do terminal, entao
+as duas versoes podem ser usadas juntas. Ela oferece as mesmas
+funcionalidades, com calendario de agendamentos, horarios livres em
+destaque e escolha de cliente/animal/servico por lista em vez de codigo.
 
 Funcionalidades
 - Clientes: cadastrar, listar, pesquisar por nome, excluir.
